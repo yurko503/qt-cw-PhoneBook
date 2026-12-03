@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.12)
+project(PhoneBookConsole LANGUAGES CXX)
+add_executable(phonebook-console console/main.cpp core/phonebook.cpp)
+target_include_directories(phonebook-console PRIVATE core)
+target_compile_features(phonebook-console PRIVATE cxx_std_17)
+if(MSVC)
+    target_compile_options(phonebook-console PRIVATE /utf-8)
+endif()

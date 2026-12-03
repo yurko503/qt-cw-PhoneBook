@@ -1,0 +1,6 @@
+/build*/
+/contacts.txt
+/contacts.txt.tmp
+*.pro.user*
+.DS_Store
+/.local-db/
